@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/aclonica</item>
+        <item>@font/akatab_medium</item>
+        <item>@font/alef_bold</item>
+        <item>@font/carattere</item>
+        <item>@font/niconne</item>
+    </array>
+</resources>

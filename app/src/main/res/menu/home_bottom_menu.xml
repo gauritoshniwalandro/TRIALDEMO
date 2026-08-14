@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/homeBottomMenuHome"
+        android:title="Home"
+        app:showAsAction="always"
+        android:icon="@drawable/home"/>
+
+    <item
+        android:id="@+id/homeBottomMenuSearch"
+        android:title="Search"
+        app:showAsAction="always"
+        android:icon="@drawable/search"/>
+
+    <item
+        android:id="@+id/homeBottomMenuUpload"
+        android:title="Upload"
+        app:showAsAction="always"
+        android:icon="@drawable/upload"/>
+
+    <item
+        android:id="@+id/homeBottomMenuArtist"
+        android:title="Artist"
+        app:showAsAction="always"
+        android:icon="@drawable/outline_account_circle_24"/>
+
+    <item
+        android:id="@+id/homeBottomMenuFavorite"
+        android:title="Favorite"
+        app:showAsAction="always"
+        android:icon="@drawable/favorite"/>
+
+</menu>

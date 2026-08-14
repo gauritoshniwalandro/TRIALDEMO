@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/myprofilebackground"
+    tools:context=".EditProfileActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_marginTop="100dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:id="@+id/ivEditProfilePhoto"
+            android:src="@drawable/profilephoto"
+            android:scaleType="centerCrop"
+            app:shapeAppearance="@style/ShapeAppearance.Material3.Corner.Full"
+            app:strokeColor="@color/black"
+            android:layout_gravity="center"
+            app:strokeWidth="2dp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16sp"
+            app:cardElevation="16sp"
+            android:layout_margin="16sp">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:fontFamily="@font/aclonica"
+                    android:text="My Profile"
+                    android:textSize="20sp"
+                    android:textStyle="italic"
+                    android:textColor="@color/purple"
+                    android:layout_marginTop="10sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Name"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:layout_marginTop="20sp"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:hint="Name"
+                    android:id="@+id/etEditProfileName"
+                    android:textColorHint="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:inputType="textPersonName"
+                    android:drawableLeft="@drawable/baseline_person_24"
+                    android:drawablePadding="16sp"
+                    android:layout_margin="8sp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Mobile No"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10sp"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:hint="Mobile No"
+                    android:id="@+id/etEditProfileMobileNo"
+                    android:textColorHint="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:inputType="number"
+                    android:drawableLeft="@drawable/outline_apps_24"
+                    android:drawablePadding="16sp"
+                    android:layout_margin="8sp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Email Id"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:layout_marginTop="10sp"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:hint="Email"
+                    android:id="@+id/etEditProfileEmail"
+                    android:textColorHint="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:inputType="textEmailAddress"
+                    android:drawableLeft="@drawable/outline_account_circle_24"
+                    android:drawablePadding="16sp"
+                    android:layout_margin="8sp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Username"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10sp"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:hint="Username"
+                    android:id="@+id/etMyProfileUsername"
+                    android:textColorHint="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:inputType="textPersonName"
+                    android:drawableLeft="@drawable/outline_account_circle_24"
+                    android:drawablePadding="16sp"
+                    android:layout_margin="8sp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Password"
+                    android:textColor="@color/black"
+                    android:textStyle="bold"
+                    android:textSize="14sp"
+                    android:layout_marginTop="10sp"/>
+
+                <EditText
+                    android:layout_width="match_parent"
+                    android:layout_height="50sp"
+                    android:hint="Password"
+                    android:id="@+id/etMyProfilePassword"
+                    android:textColorHint="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:inputType="textPassword"
+                    android:drawableLeft="@drawable/outline_apps_24"
+                    android:drawablePadding="16sp"
+                    android:layout_margin="8sp"
+                    />
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/btnMyProfileSave"
+                    android:text="Save"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_margin="8sp"
+                    android:layout_marginTop="14sp"
+                    android:layout_gravity="center"/>
+
+                <Button
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/btnDeleteAccount"
+                    android:text="Delete Account"
+                    android:textStyle="bold"
+                    android:textSize="16dp"
+                    android:layout_margin="8sp"
+                    android:layout_marginTop="10sp"
+                    android:layout_gravity="center"
+                    android:backgroundTint="@color/red"/>
+
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Logout"
+            android:textColor="@color/red"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:drawableLeft="@drawable/logout_24"
+            android:drawablePadding="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="150dp"
+            android:layout_marginLeft="20dp"
+            android:id="@+id/tvEditProfileLogout"/>
+
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

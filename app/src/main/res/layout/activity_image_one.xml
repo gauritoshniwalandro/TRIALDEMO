@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".textclick.ImageOneActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="100dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="350dp"
+            android:layout_height="350dp"
+            app:cardBackgroundColor="@color/baby_pink"
+            app:cardCornerRadius="16sp"
+            app:cardElevation="16sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"
+            android:layout_margin="16sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_gravity="center">
+
+                <ImageView
+                    android:layout_width="300dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="1dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimagesix"/>
+
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="This is a striking abstract watercolor painting defined by its
+bold use of color and mathematical form. The composition is
+dominated by a large, luminous golden spiral rendered in warm
+gradients of yellow, orange, and crimson, reminiscent of a nautilus
+shell or the Fibonacci sequence found in nature. The spiral’s
+radiating lines give it a sense of energy and expansion, while its
+placement against deep indigo and violet backgrounds creates
+powerful contrast. Flowing ribbons of magenta and purple
+weave through the piece, connecting the spiral to secondary
+circular forms in the lower right that resemble
+planets, cells, or concentric sound waves."
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:layout_marginTop="5sp"
+            android:layout_margin="5sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="The artist used a watercolor-on-paper technique, evident from
+the soft wet-on-wet blends, pigment granulation, and visible
+paper texture. Thin ink or graphite construction lines overlay
+the watercolor washes, adding a technical, blueprint-like quality
+to the organic forms. This blend of fluid color and precise
+geometry places the work within abstract expressionism
+with influences from sacred geometry and surrealism. The
+color palette strategically uses complementary pairs like yellow
+and purple, orange and blue, to create visual vibration and depth"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:layout_marginTop="5sp"
+            android:layout_margin="5sp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Thematically, the painting feels both cosmic and
+microscopic, suggesting themes of natural order, growth, and
+interconnectedness. The spiral can be read as a symbol of
+life’s unfolding patterns, while the orbs evoke unity and cycles.
+The overall effect is musical and rhythmic, almost like a visual
+representation of harmony. Stylistically, it echoes works by
+Wassily Kandinsky and Hilma af Klint, who similarly used abstract
+geometric forms and vibrant color to explore spiritual and natural
+concepts. While the specific artist of this piece isn’t identifiable
+from the image alone, it’s a strong example of contemporary
+abstract watercolor that merges mathematical beauty with expressive color."
+            android:textStyle="bold"
+            android:textSize="14sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="5sp"
+            android:layout_margin="5sp"/>
+    </LinearLayout>
+
+</ScrollView>

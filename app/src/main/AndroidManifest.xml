@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/logo"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Art_Gallery">
+        <activity
+            android:name=".ForgetPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EntertainmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".textclick.ImageThreeActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".textclick.ImageTwoActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".textclick.ImageOneActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".MoreActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".EditProfileActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <!--
+             TODO: Before you run your application, you need a Google Maps API key.
+
+             To get one, follow the directions here:
+
+                https://developers.google.com/maps/documentation/android-sdk/get-api-key
+
+             Once you have your API key (it starts with "AIza"), define a new property in your
+             project's local.properties file (e.g. MAPS_API_KEY=Aiza...), and replace the
+             "YOUR_API_KEY" string in this file with "${MAPS_API_KEY}".
+        -->
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyDXKrtmMVOvzYhO9YDMYIdILpIThd8WW3w" />
+
+        <activity
+            android:name=".googlemap.MyLocationActivity"
+            android:exported="false"
+            android:label="@string/title_activity_my_location"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".AboutUsActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".ContactUsActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".MyProfileActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".HomeActivity"
+            android:exported="false"
+            android:theme="@style/ShowActionBarDark" />
+        <activity
+            android:name=".RegistrationActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

@@ -1,0 +1,436 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".fragment.HomeFragment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="100dp">
+
+        <com.denzcoskun.imageslider.ImageSlider
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:id="@+id/isHomeImageSlider"
+            app:iss_auto_cycle="true"
+            app:iss_delay="3000"
+            app:iss_period="3000"
+            app:iss_selected_dot="@drawable/default_selected_dot"
+            app:iss_unselected_dot="@drawable/default_unselected_dot"/>
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        app:cardBackgroundColor="@color/pink"
+        app:cardCornerRadius="16sp"
+        app:cardElevation="16sp"
+        android:layout_marginTop="500dp"
+        android:layout_margin="16sp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            >
+
+            <ImageView
+                android:layout_width="170dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginLeft="9dp"
+                android:layout_gravity="center"
+                android:src="@drawable/homeimagefour"/>
+
+            <ImageView
+                android:layout_width="170dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginLeft="9dp"
+                android:layout_gravity="center"
+                android:src="@drawable/homeimagefive"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+
+        <Button
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:id="@+id/btnMore"
+            android:text="More.."
+            android:textStyle="bold"
+            android:layout_gravity="right"
+            android:layout_marginRight="15dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Explore More Like Famous Morden Painting Abstract"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="5sp"
+            android:layout_marginLeft="10sp"/>
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="170dp"
+        app:cardBackgroundColor="@color/baby_pink"
+        app:cardCornerRadius="16sp"
+        app:cardElevation="16sp"
+        android:layout_marginTop="500dp"
+        android:layout_margin="16sp">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="horizontal"
+        >
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginLeft="25dp"
+            >
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="120dp"
+                android:src="@drawable/homeimagemotherchild"
+                android:scaleType="fitXY"
+                android:layout_marginTop="10dp"
+                />
+            
+            <TextView
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="Mother Child"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="7sp"
+                android:id="@+id/tvHomeMotherChild"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginLeft="20dp">
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:src="@drawable/homeimageradhakrishna"
+                android:scaleType="fitXY"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="100dp"
+                android:layout_height="wrap_content"
+                android:text="Radha Krishna"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="7sp"
+                android:id="@+id/tvHomeRadhaKrishna"/>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_marginLeft="20dp">
+
+            <ImageView
+                android:layout_width="90dp"
+                android:layout_height="120dp"
+                android:src="@drawable/homeimagehorse"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="90dp"
+                android:layout_height="wrap_content"
+                android:text="Horse Art"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="7sp"
+                android:id="@+id/tvHomeHouseArt"/>
+
+        </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            app:cardBackgroundColor="@color/baby_pink"
+            app:cardCornerRadius="16sp"
+            app:cardElevation="16sp"
+            android:layout_marginTop="500dp"
+            android:layout_margin="16sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                >
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="1dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimagesix"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="180dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:text="This looks like a modern abstract watercolor-style digital artwork built around spirals, arcs, and layered circular forms in warm oranges, yellows, magentas,and deep blues/purples..... "
+                    android:textStyle="bold"
+                    />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Click here for all information"
+                        android:textStyle="italic"
+                        android:textColor="@color/blue"
+                        android:layout_gravity="right"
+                        android:id="@+id/tvimageonemoreinfo"/>
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            app:cardBackgroundColor="@color/baby_pink"
+            app:cardCornerRadius="16sp"
+            app:cardElevation="16sp"
+            android:layout_marginTop="500dp"
+            android:layout_margin="16sp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                >
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="1dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimageseven"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="180dp"
+                        android:layout_height="170dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginLeft="10dp"
+                        android:text="This is a vibrant abstract contemporary artwork built around a dynamic spiral vortex composition. Interlocking ribbon-like forms in warm oranges, reds, and golds swirl against contrasting deep blues, purples, and teals, creating strong visual movement that draws the eye toward the center.  "
+                        android:textStyle="bold"
+                        android:textSize="12sp"
+                        />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Click here for all information"
+                        android:textStyle="italic"
+                        android:textColor="@color/blue"
+                        android:layout_gravity="right"
+                        android:id="@+id/tvimagetwomoreinfo"/>
+
+                </LinearLayout>
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="220dp"
+        app:cardBackgroundColor="@color/baby_pink"
+        app:cardCornerRadius="16sp"
+        app:cardElevation="16sp"
+        android:layout_marginTop="500dp"
+        android:layout_margin="16sp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            >
+
+            <ImageView
+                android:layout_width="170dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginLeft="9dp"
+                android:layout_gravity="center"
+                android:src="@drawable/homeimageeight"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="180dp"
+                    android:layout_height="170dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginLeft="10dp"
+                    android:text="This artwork is a striking example of modern abstract geometric art, heavily influenced by Cubism and Orphism. The composition revolves around three dynamic spiral forms that interlock and flow into one another, creating a powerful sense of rhythm, movement, and energy.... "
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Click here for all information"
+                    android:textStyle="italic"
+                    android:textColor="@color/blue"
+                    android:layout_gravity="right"
+                    android:id="@+id/tvimagethreemoreinfo"/>
+
+            </LinearLayout>
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="People interest in Famous Morden Painting Abstract"
+            android:textColor="@color/black"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginTop="5sp"
+            android:layout_marginLeft="10sp"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="170dp"
+            app:cardBackgroundColor="@color/baby_pink"
+            app:cardCornerRadius="16sp"
+            app:cardElevation="16sp"
+            android:layout_marginTop="500dp"
+            android:layout_margin="16sp">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                >
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginLeft="25dp"
+                    >
+
+                    <ImageView
+                        android:layout_width="90dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/homeimagehd"
+                        android:scaleType="fitXY"
+                        android:layout_marginTop="10dp"
+                        />
+
+                    <TextView
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="HD"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="7sp"
+                        android:id="@+id/tvHomeHd"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginLeft="20dp">
+
+                    <ImageView
+                        android:layout_width="100dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/homeimageaesthetic"
+                        android:scaleType="fitXY"
+                        android:layout_marginTop="10dp"/>
+
+                    <TextView
+                        android:layout_width="100dp"
+                        android:layout_height="wrap_content"
+                        android:text="Aesthetic"
+                        android:id="@+id/tvHomeAesthetic"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="7sp"/>
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical"
+                    android:layout_marginLeft="20dp">
+
+                    <ImageView
+                        android:layout_width="90dp"
+                        android:layout_height="120dp"
+                        android:src="@drawable/homeimageroyaltyfree"
+                        android:layout_marginTop="10dp"
+                        android:scaleType="fitXY"/>
+
+                    <TextView
+                        android:layout_width="90dp"
+                        android:layout_height="wrap_content"
+                        android:text="Royalty Free"
+                        android:id="@+id/tvHomeImageRoyaltyFree"
+                        android:textStyle="bold"
+                        android:textColor="@color/black"
+                        android:layout_marginTop="7sp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".MoreActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginTop="100dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/pink"
+        app:cardCornerRadius="16sp"
+        app:cardElevation="16sp"
+        android:layout_marginTop="20dp"
+        android:layout_margin="16sp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            >
+
+            <ImageView
+                android:layout_width="170dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginLeft="9dp"
+                android:layout_gravity="center"
+                android:src="@drawable/homeimagefour"/>
+
+            <ImageView
+                android:layout_width="170dp"
+                android:layout_height="200dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginLeft="9dp"
+                android:layout_gravity="center"
+                android:src="@drawable/homeimagefive"/>
+
+        </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                >
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimagesix"/>
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimageseven"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                >
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimageeight"/>
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimagenine"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                >
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimagefour"/>
+
+                <ImageView
+                    android:layout_width="170dp"
+                    android:layout_height="200dp"
+                    android:layout_marginLeft="9dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/homeimageten"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+
+</ScrollView>
